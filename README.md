@@ -1,7 +1,7 @@
 ﻿# Folipera
 
 付箋とラベルでメモを整理する、Windows向けのテキストメモアプリです。
-インストール不要の **0.1.13** を配布します。
+インストール不要の **0.1.14** を配布します。
 
 ![Foliperaの画面例](preview.png)
 
@@ -66,7 +66,9 @@ WindowsでFoliperaに関連付けたファイルは、起動中のFoliperaで開
 | 指定行へ移動／日時挿入 | Ctrl+G／F5 |
 | メモ一覧 | Ctrl+Shift+E |
 | 拡大・縮小／100%へ戻す | Ctrl+マウスホイール、Ctrl++・Ctrl+-／Ctrl+0 |
-| Markdownプレビュー | Ctrl+Shift+V |
+| 貼り付け | Ctrl+V |
+| 値だけ貼り付け（プレーンテキスト） | Ctrl+Shift+V |
+| Markdownプレビュー | 「表示」メニュー → 「Markdownプレビュー」 |
 | 行の移動／複製 | Alt+↑・↓／Alt+Shift+↑・↓ |
 | 次の同じ語／すべての同じ語を選択 | Ctrl+D／Ctrl+Shift+L |
 | 追加カーソル／追加カーソルを解除 | Alt+クリック／Esc |
